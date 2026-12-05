@@ -1,0 +1,5 @@
+business_reference,business_name,invoice_number,transaction_date,total_amount,currency,payment_reference,payment_amount
+70084112,Blantyre Hardware & Steel Ltd,INV-2210,2026-09-19,495200.00,MWK,CHQ-FDH-3355,495200.00
+30048291,Castel Malawi Ltd,INV-0945,2026-09-20,384600.00,MWK,RTGS-4499,210000.00
+20019283,Illovo Sugar Malawi Plc,INV-0488,2026-09-21,276400.00,MWK,EFT-NBM-9240,276400.00
+90077412,Shire Valley Transport Ltd,INV-3302,2026-09-22,55000.00,MWK,RTGS-OVER-71,310000.00

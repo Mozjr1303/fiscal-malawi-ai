@@ -1,0 +1,45 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.venv/
+env/
+venv/
+ENV/
+
+# Database & SQLite files
+*.sqlite3
+*.db
+test_fiscalguard.db
+
+# Frontend & Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model and Data Temporary Files
+ml/data/*.tmp
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large binary reports & reference docs
+*.docx
+*.pptx
+*.pdf
+ref/

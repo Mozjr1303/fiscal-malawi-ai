@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Gill Sans MT", "Gill Sans", Calibri, "Trebuchet MS", sans-serif;
+}
+
+@layer base {
+  :root {
+    --obsidian-950: #0c0a09;
+    --obsidian-900: #141210;
+    --obsidian-800: #1c1917;
+    --obsidian-700: #262320;
+    --orange-500: #ff6b00;
+    --orange-600: #e05e00;
+    --orange-400: #ff8c38;
+    --orange-100: #24160c;
+    --fin-teal: #145365;
+    --fin-teal-soft: #e3eef1;
+    --fin-canvas: #f3f6f8;
+  }
+
+  body {
+    background-color: #f3f6f8;
+    color: #0f172a;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Unified Homepage Dark Obsidian & Vibrant Orange (#ff6b00) Portal Theme */
+.portal-theme .bg-white {
+  background: linear-gradient(180deg, #1f1c19 0%, #161412 100%) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff;
+}
+
+.portal-theme .bg-slate-50,
+.portal-theme .bg-slate-50\/80,
+.portal-theme .bg-slate-50\/50,
+.portal-theme .bg-\[\#f8fafc\] {
+  background-color: #141210 !important;
+}
+
+.portal-theme .bg-slate-100,
+.portal-theme .bg-slate-200 {
+  background-color: #262320 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.portal-theme .hover\:bg-slate-50:hover,
+.portal-theme .hover\:bg-slate-50\/80:hover,
+.portal-theme .hover\:bg-slate-100:hover,
+.portal-theme .hover\:bg-slate-200:hover {
+  background-color: rgba(255, 107, 0, 0.1) !important;
+}
+
+.portal-theme .text-slate-900 {
+  color: #ffffff !important;
+}
+
+.portal-theme .text-slate-800,
+.portal-theme .text-slate-700 {
+  color: #e7e5e4 !important;
+}
+
+.portal-theme .text-slate-600,
+.portal-theme .text-slate-500 {
+  color: #a8a29e !important;
+}
+
+.portal-theme .text-slate-400,
+.portal-theme .text-slate-300 {
+  color: #8a837c !important;
+}
+
+/* Ensure orange buttons always have crisp black text */
+.portal-theme .bg-\[\#ff6b00\],
+.portal-theme .bg-\[\#ff6b00\].text-slate-950,
+.portal-theme .bg-\[\#ff6b00\].text-white {
+  color: #000000 !important;
+}
+
+.portal-theme .border-slate-100,
+.portal-theme .border-slate-200,
+.portal-theme .border-slate-300,
+.portal-theme .border-slate-700,
+.portal-theme .border-slate-800 {
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.portal-theme .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+.portal-theme .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(255, 255, 255, 0.09) !important;
+}
+
+/* Inputs, Selects, Textareas in Portal Theme */
+.portal-theme input:not([type="checkbox"]):not([type="radio"]),
+.portal-theme select,
+.portal-theme textarea {
+  background-color: #12100e !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+.portal-theme input::placeholder,
+.portal-theme textarea::placeholder {
+  color: #78716c !important;
+}
+
+.portal-theme input:focus,
+.portal-theme select:focus,
+.portal-theme textarea:focus {
+  border-color: #ff6b00 !important;
+  box-shadow: 0 0 0 2px rgba(255, 107, 0, 0.25) !important;
+}
+
+/* Translucent Dark Status & Alert Badges (matching Homepage "Matched together" pill) */
+.portal-theme .bg-emerald-50,
+.portal-theme .bg-emerald-100 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+  border-color: rgba(16, 185, 129, 0.35) !important;
+  color: #34d399 !important;
+}
+
+.portal-theme .text-emerald-600,
+.portal-theme .text-emerald-700,
+.portal-theme .text-emerald-800,
+.portal-theme .text-emerald-900 {
+  color: #34d399 !important;
+}
+
+.portal-theme .bg-rose-50,
+.portal-theme .bg-rose-100,
+.portal-theme .bg-red-50,
+.portal-theme .bg-red-100 {
+  background-color: rgba(244, 63, 94, 0.14) !important;
+  border-color: rgba(244, 63, 94, 0.35) !important;
+  color: #fb7185 !important;
+}
+
+.portal-theme .text-rose-600,
+.portal-theme .text-rose-700,
+.portal-theme .text-rose-800,
+.portal-theme .text-rose-900 {
+  color: #fb7185 !important;
+}
+
+.portal-theme .bg-amber-50,
+.portal-theme .bg-amber-100,
+.portal-theme .bg-orange-50,
+.portal-theme .bg-orange-100 {
+  background-color: rgba(255, 107, 0, 0.15) !important;
+  border-color: rgba(255, 107, 0, 0.4) !important;
+  color: #ff8c38 !important;
+}
+
+.portal-theme .text-amber-600,
+.portal-theme .text-amber-700,
+.portal-theme .text-amber-800,
+.portal-theme .text-amber-900 {
+  color: #ff8c38 !important;
+}
+
+.portal-theme .bg-blue-50,
+.portal-theme .bg-blue-100 {
+  background-color: rgba(59, 130, 246, 0.14) !important;
+  border-color: rgba(59, 130, 246, 0.35) !important;
+  color: #60a5fa !important;
+}
+
+.portal-theme .text-blue-600,
+.portal-theme .text-blue-700,
+.portal-theme .text-blue-800,
+.portal-theme .text-blue-900 {
+  color: #60a5fa !important;
+}
+
+/* Recharts Dark Theme Harmonization */
+.portal-theme .recharts-cartesian-grid line {
+  stroke: rgba(255, 255, 255, 0.08) !important;
+}
+
+.portal-theme .recharts-text {
+  fill: #a8a29e !important;
+}
+
+.portal-theme .recharts-default-tooltip {
+  background-color: #171513 !important;
+  border: 1px solid rgba(255, 107, 0, 0.45) !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+}
+
+/* Subtle Clean Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+.portal-theme ::-webkit-scrollbar-thumb {
+  background: #332e2a;
+}

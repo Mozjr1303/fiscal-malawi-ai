@@ -1,0 +1,48 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: fiscalguard-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-fiscalguard}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-FiscalGuardProd2026}
+      POSTGRES_DB: ${POSTGRES_DB:-fiscalguard}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fiscalguard"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fiscalguard-api
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql+psycopg2://fiscalguard:FiscalGuardProd2026@db:5432/fiscalguard
+      OLLAMA_BASE_URL: http://ai-engine:11434
+    depends_on:
+      db:
+        condition: service_healthy
+
+  ai-engine:
+    image: ollama/ollama:latest
+    container_name: fiscalguard-sovereign-ai
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollamadata:/root/.ollama
+
+volumes:
+  pgdata:
+  ollamadata:
