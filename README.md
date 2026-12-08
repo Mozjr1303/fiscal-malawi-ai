@@ -1,8 +1,19 @@
-# Malawi FiscalGuard
+---
+title: FISCAL MALAWI
+emoji: 🛡️
+colorFrom: green
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+short_description: AI-Powered Hybrid Banking Transaction Fraud Detection Platform
+---
 
-> **Subtitle**: Malawi Fiscal Intelligence and Financial Anomaly Detection System  
-> **Status**: Independent Prototype Demonstrator — Aligned with the Development Priorities of **Malawi 2063**  
-> **Notice**: This system operates using synthetic demonstration data. It is not an official Malawi Revenue Authority (MRA) product.
+# FISCAL MALAWI
+
+> **Subtitle**: AI-Powered Hybrid Banking Transaction Fraud Detection Platform  
+> **Status**: Independent Prototype Demonstrator — Built for Malawian Banking & Financial Integrity (MWK)  
+> **Notice**: This system operates using clearly labelled synthetic demonstration data and uploaded CSV ledgers/statements. It is not connected to a live commercial bank or official MRA endpoint.
 
 ---
 
